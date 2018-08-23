@@ -24,4 +24,4 @@ After the transformations, we will get the formulas:
 
 ![formulas_z](https://github.com/VBrazhnik/FdF/blob/master/images/formulas_z.svg)
 
-Source: [http://grafika.me/node/82](http://grafika.me/node/82) (Russian)
+[Source of information](http://grafika.me/node/82) (Russian)
