@@ -93,7 +93,7 @@ int close(void *param)
 
 ### Key codes
 
-![key_codes]()
+![key_codes](https://github.com/VBrazhnik/FdF/blob/master/images/key_codes.png)
 
 ### Mouse button codes
 
