@@ -4,7 +4,7 @@ There are **true** isometric projection and **2:1** isometric projection.
 
 **2:1** isometric projection uses a 26.57° angle (0.46373398 rad).
 
-![isometric_projections](http://vectips.com/wp-content/uploads/2015/02/01.png)
+![isometric_projections](https://github.com/VBrazhnik/FdF/blob/master/images/isometric_projections.svg)
 
 [Source of information](http://vectips.com/tutorials/isometric-infographic-vectors/)
 
