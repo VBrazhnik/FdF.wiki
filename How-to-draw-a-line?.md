@@ -1,0 +1,1 @@
+To draw a line you can use [Bresenham's line algorithm](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm) (simpler solution) or [Xiaolin Wu's line algorithm](https://en.wikipedia.org/wiki/Xiaolin_Wu%27s_line_algorithm) (more sophisticated solution which will produced more beautiful result).
