@@ -1,5 +1,3 @@
-## How to handle mouse buttons and key presses?
-
 On `macOS`, if you want to handle mouse buttons and key presses and close the window with the red button, you can use the following function instead of the other hook functions:
 
 ```c
