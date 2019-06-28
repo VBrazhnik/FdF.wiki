@@ -198,6 +198,6 @@ So in the case of little-endian format, you have to use reversed order of color 
     fdf->data_addr[i] = color; // B — Blue
     fdf->data_addr[++i] = color >> 8; // G — Green
     fdf->data_addr[++i] = color >> 16; // R — Red
-	fdf->data_addr[++i] = 0; // Alpha channel
+    fdf->data_addr[++i] = 0; // Alpha channel
 // ...
 ```
